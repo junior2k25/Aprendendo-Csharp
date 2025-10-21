@@ -1,0 +1,14 @@
+C:\Users\ra44698525896\Desktop\Bruno 07-10\bin\Debug\net9.0\Bruno 07-10.exe
+C:\Users\ra44698525896\Desktop\Bruno 07-10\bin\Debug\net9.0\Bruno 07-10.deps.json
+C:\Users\ra44698525896\Desktop\Bruno 07-10\bin\Debug\net9.0\Bruno 07-10.runtimeconfig.json
+C:\Users\ra44698525896\Desktop\Bruno 07-10\bin\Debug\net9.0\Bruno 07-10.dll
+C:\Users\ra44698525896\Desktop\Bruno 07-10\bin\Debug\net9.0\Bruno 07-10.pdb
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.AssemblyInfoInputs.cache
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.AssemblyInfo.cs
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.csproj.CoreCompileInputs.cache
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.dll
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\refint\Bruno 07-10.dll
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.pdb
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\Bruno 07-10.genruntimeconfig.cache
+C:\Users\ra44698525896\Desktop\Bruno 07-10\obj\Debug\net9.0\ref\Bruno 07-10.dll
